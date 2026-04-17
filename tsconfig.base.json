@@ -16,6 +16,10 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@damingerdai/source"]
+    "customConditions": ["@damingerdai/source"],
+    "paths": {
+      "@damingerdai/ui": ["libs/ui/src/index.ts"],
+      "@damingerdai/ui/*": ["libs/ui/src/lib/*"] 
+    }
   }
 }
