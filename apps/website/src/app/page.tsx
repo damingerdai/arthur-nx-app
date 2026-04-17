@@ -1,4 +1,4 @@
-import { Button } from "@damingerdai/ui";
+import { Button, OrgUi } from "@damingerdai/ui";
 
 
 export default function Index() {
@@ -9,7 +9,9 @@ export default function Index() {
    */
   return (
     <div>
-      <Button>Hello World</Button>
+      <h1 className="text-3xl font-bold underline">Hello World</h1>
+      <Button className="bg-amber-950 font-bold text-white rounded-3xl p-4">Hello World</Button>
+      <OrgUi />
     </div>
   );
 }

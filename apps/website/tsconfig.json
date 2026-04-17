@@ -32,6 +32,7 @@
     "src/**/*.jsx",
     "../../apps/website/.next/types/**/*.ts",
     "../../dist/apps/website/.next/types/**/*.ts",
+    "index.d.ts",
     "next-env.d.ts"
   ],
   "exclude": [
